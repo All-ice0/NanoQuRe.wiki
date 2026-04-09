@@ -1,0 +1,1 @@
+To use NanoQuRe package, sequencing summary generated from Dorado is mandatory. 
